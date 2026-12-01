@@ -41,3 +41,5 @@
 - Sort results by match score, highest first
 - Flag any role where the stated salary is below ₹3 LPA
 - Flag any role that requires a bond or work-experience certificate
+
+- Flag any role where the stated salary is below ₹3 LPA
